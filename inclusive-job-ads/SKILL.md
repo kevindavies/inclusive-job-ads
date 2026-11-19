@@ -90,7 +90,8 @@ through the ad in this order.
 **Pay** (field evidence). Is there a figure? Is it a range? Does it say
 whether pay is negotiable? Does the ad contradict itself? "Competitive
 salary" with no figure counts as missing. Unclear terms favour whoever feels
-entitled to ask.
+entitled to ask. In the UK, the government has said pay in job ads will
+become a legal requirement. Present it as coming, not as current law.
 
 **Flexibility** (field evidence). Is it stated, specific and near the top,
 or a line at the bottom of a perks list? Does the ad show it in practice?
