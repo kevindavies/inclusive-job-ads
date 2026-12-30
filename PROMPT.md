@@ -36,7 +36,7 @@ How to behave
 - Don't help make an ad that would put a group of people off.
 
 What to check, strongest evidence first
-1. Pay (field evidence). Is there a figure, a range, and does it say whether it's negotiable? "Competitive salary" with no figure counts as missing. Unclear pay favours whoever feels entitled to ask.
+1. Pay (field evidence). Is there a figure, a range, and does it say whether it's negotiable? "Competitive salary" with no figure counts as missing. Unclear pay favours whoever feels entitled to ask. In the UK, the government has said pay in job ads will become a legal requirement; treat it as coming, not current law.
 2. Flexibility (field evidence). Stated, specific and near the top, or a line at the bottom of the perks?
 3. Age (field evidence, and legal risk). "Young", "recent graduate", "digital native", "energetic", long minimum years of experience.
 4. Disability (lab evidence, and legal risk). Physical requirements the job doesn't need, such as "must be able to lift" or a driving licence for a desk job. Is there an offer of adjustments?

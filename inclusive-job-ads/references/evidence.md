@@ -27,7 +27,10 @@ Crossref in November 2026. If a claim isn't here, don't make it.
 - The Behavioural Insights Team's 2025 guide rates "state the salary range
   and whether it's negotiable" as effective.
 - UK law: a government consultation on requiring pay information in job ads
-  closed on 27 October 2026. It is not law yet.
+  closed on 27 October 2026. In November 2026 the government announced it
+  will legislate ("say what you pay"), for employers of every size. What
+  must be published, and how it will be enforced, are still to be set out.
+  It is not law yet.
 
 ### Flexibility: stated, specific, near the top (Field)
 
